@@ -1,6 +1,6 @@
 import React, { useContext } from 'react';
 import { Link } from 'react-router-dom';
-import UserContext from '../../UserContext';
+import {UserContext} from '../../UserContext';
 import '../../core/global.scss';
 import './layout.scss';
 

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import UserContext from './UserContext';
+import {UserProvider} from './UserContext';
 import Header from './core/layout/Header';
 import Home from './core/layout/Home';
 import Login from './features/users/Login';
@@ -14,7 +14,7 @@ const App = () => {
   const [user, setUser] = useState(token);
 
   return (
-    <UserContext.Provider value={{ user, setUser }}>
+    <UserProvider>
       <BrowserRouter>
         <Header />
         <div className="container">
@@ -26,7 +26,7 @@ const App = () => {
           </Routes>
         </div>
       </BrowserRouter>
-    </UserContext.Provider>
+    </UserProvider>
   );
 }
 
